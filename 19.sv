@@ -37,7 +37,7 @@ module top();
 		tx.print();
 	end
 endmodule
-w/# pclk=0
+/# pclk=0
 //# prst=0
 //# pwrite=0
 //# paddr=6
